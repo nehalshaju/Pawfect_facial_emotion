@@ -1,0 +1,85 @@
+2025-10-26 22:04:05,500 - DogEmotionRecognition - INFO - ============================================================
+2025-10-26 22:04:05,501 - DogEmotionRecognition - INFO - DOG EMOTION RECOGNITION - TRAINING
+2025-10-26 22:04:05,501 - DogEmotionRecognition - INFO - ============================================================
+2025-10-26 22:04:05,501 - DogEmotionRecognition - INFO - Log file: C:\Users\Nehal\Desktop\pet_emotion-main\logs\training_20251026_220405.log
+2025-10-26 22:04:05,693 - DogEmotionRecognition - INFO - Found 4 classes: ['angry', 'happy', 'relaxed', 'sad']
+2025-10-26 22:04:05,697 - DogEmotionRecognition - INFO - Creating data generators...
+2025-10-26 22:04:06,390 - DogEmotionRecognition - INFO - 
+============================================================
+2025-10-26 22:04:06,391 - DogEmotionRecognition - INFO - DATASET INFORMATION
+2025-10-26 22:04:06,391 - DogEmotionRecognition - INFO - ============================================================
+2025-10-26 22:04:06,392 - DogEmotionRecognition - INFO - Number of classes: 4
+2025-10-26 22:04:06,392 - DogEmotionRecognition - INFO - Class mapping: {'angry': 0, 'happy': 1, 'relaxed': 2, 'sad': 3}
+2025-10-26 22:04:06,393 - DogEmotionRecognition - INFO - Training samples: 13947
+2025-10-26 22:04:06,393 - DogEmotionRecognition - INFO - Validation samples: 5974
+2025-10-26 22:04:06,394 - DogEmotionRecognition - INFO - Test samples: 5974
+2025-10-26 22:04:06,394 - DogEmotionRecognition - INFO - Image size: (224, 224)
+2025-10-26 22:04:06,394 - DogEmotionRecognition - INFO - Batch size: 32
+2025-10-26 22:04:06,395 - DogEmotionRecognition - INFO - ============================================================
+
+2025-10-26 22:04:06,397 - DogEmotionRecognition - INFO - Class distribution:
+2025-10-26 22:04:06,397 - DogEmotionRecognition - INFO -   angry: 2280 samples (weight: 1.529)
+2025-10-26 22:04:06,397 - DogEmotionRecognition - INFO -   happy: 4049 samples (weight: 0.861)
+2025-10-26 22:04:06,398 - DogEmotionRecognition - INFO -   relaxed: 3745 samples (weight: 0.931)
+2025-10-26 22:04:06,398 - DogEmotionRecognition - INFO -   sad: 3873 samples (weight: 0.900)
+2025-10-26 22:04:06,398 - DogEmotionRecognition - INFO - Building model architecture...
+2025-10-26 22:04:07,166 - DogEmotionRecognition - INFO - Model built successfully with 4 output classes
+2025-10-26 22:04:07,166 - DogEmotionRecognition - INFO - 
+============================================================
+2025-10-26 22:04:07,167 - DogEmotionRecognition - INFO - MODEL ARCHITECTURE
+2025-10-26 22:04:07,167 - DogEmotionRecognition - INFO - ============================================================
+2025-10-26 22:04:07,174 - DogEmotionRecognition - INFO - Total parameters: 2,625,476
+2025-10-26 22:04:07,174 - DogEmotionRecognition - INFO - Trainable parameters: 364,420
+2025-10-26 22:04:07,175 - DogEmotionRecognition - INFO - Non-trainable parameters: 2,261,056
+2025-10-26 22:04:07,175 - DogEmotionRecognition - INFO - ============================================================
+
+2025-10-26 22:04:07,175 - DogEmotionRecognition - INFO - 
+============================================================
+2025-10-26 22:04:07,176 - DogEmotionRecognition - INFO - STARTING INITIAL TRAINING
+2025-10-26 22:04:07,176 - DogEmotionRecognition - INFO - ============================================================
+2025-10-27 00:41:28,972 - DogEmotionRecognition - INFO - 
+============================================================
+2025-10-27 00:41:28,974 - DogEmotionRecognition - INFO - TRAINING SUMMARY
+2025-10-27 00:41:28,975 - DogEmotionRecognition - INFO - ============================================================
+2025-10-27 00:41:28,975 - DogEmotionRecognition - INFO - Final Training Accuracy: 57.64%
+2025-10-27 00:41:28,975 - DogEmotionRecognition - INFO - Final Validation Accuracy: 50.87%
+2025-10-27 00:41:28,976 - DogEmotionRecognition - INFO - Final Training Loss: 1.0128
+2025-10-27 00:41:28,976 - DogEmotionRecognition - INFO - Final Validation Loss: 1.1585
+2025-10-27 00:41:28,976 - DogEmotionRecognition - INFO - Best Validation Accuracy: 51.27% (Epoch 19)
+2025-10-27 00:41:28,977 - DogEmotionRecognition - INFO - ============================================================
+
+2025-10-27 00:41:28,977 - DogEmotionRecognition - INFO - 
+============================================================
+2025-10-27 00:41:28,978 - DogEmotionRecognition - INFO - STARTING FINE-TUNING
+2025-10-27 00:41:28,979 - DogEmotionRecognition - INFO - ============================================================
+2025-10-27 00:41:28,980 - DogEmotionRecognition - INFO - Unfreezing last 30 layers for fine-tuning...
+2025-10-27 00:41:29,088 - DogEmotionRecognition - INFO - Trainable parameters after unfreezing: 1,890,820
+2025-10-27 02:11:54,252 - DogEmotionRecognition - INFO - 
+============================================================
+2025-10-27 02:11:54,255 - DogEmotionRecognition - INFO - TRAINING SUMMARY
+2025-10-27 02:11:54,255 - DogEmotionRecognition - INFO - ============================================================
+2025-10-27 02:11:54,256 - DogEmotionRecognition - INFO - Final Training Accuracy: 61.10%
+2025-10-27 02:11:54,256 - DogEmotionRecognition - INFO - Final Validation Accuracy: 53.80%
+2025-10-27 02:11:54,256 - DogEmotionRecognition - INFO - Final Training Loss: 0.9345
+2025-10-27 02:11:54,257 - DogEmotionRecognition - INFO - Final Validation Loss: 1.1238
+2025-10-27 02:11:54,257 - DogEmotionRecognition - INFO - Best Validation Accuracy: 54.17% (Epoch 9)
+2025-10-27 02:11:54,257 - DogEmotionRecognition - INFO - ============================================================
+
+2025-10-27 02:11:54,258 - DogEmotionRecognition - INFO - 
+============================================================
+2025-10-27 02:11:54,258 - DogEmotionRecognition - INFO - EVALUATING ON TEST SET
+2025-10-27 02:11:54,259 - DogEmotionRecognition - INFO - ============================================================
+2025-10-27 02:13:47,663 - DogEmotionRecognition - INFO - Test Loss: 1.1218
+2025-10-27 02:13:47,664 - DogEmotionRecognition - INFO - Test Accuracy: 54.17%
+2025-10-27 02:13:47,664 - DogEmotionRecognition - INFO - Test Top-2 Accuracy: 77.52%
+2025-10-27 02:13:47,665 - DogEmotionRecognition - INFO - Saving model to C:\Users\Nehal\Desktop\pet_emotion-main\models\dog_emotion_model.keras
+2025-10-27 02:13:48,426 - DogEmotionRecognition - INFO - Model saved successfully
+2025-10-27 02:13:48,428 - DogEmotionRecognition - INFO - Class labels saved to C:\Users\Nehal\Desktop\pet_emotion-main\models\class_labels.json
+2025-10-27 02:13:48,431 - DogEmotionRecognition - INFO - Training history saved to C:\Users\Nehal\Desktop\pet_emotion-main\models\training_history.json
+2025-10-27 02:13:48,431 - DogEmotionRecognition - INFO - 
+============================================================
+2025-10-27 02:13:48,432 - DogEmotionRecognition - INFO - TRAINING COMPLETED SUCCESSFULLY!
+2025-10-27 02:13:48,432 - DogEmotionRecognition - INFO - ============================================================
+2025-10-27 02:13:48,432 - DogEmotionRecognition - INFO - Model saved to: C:\Users\Nehal\Desktop\pet_emotion-main\models\dog_emotion_model.keras
+2025-10-27 02:13:48,433 - DogEmotionRecognition - INFO - Class labels saved to: C:\Users\Nehal\Desktop\pet_emotion-main\models\class_labels.json
+2025-10-27 02:13:48,433 - DogEmotionRecognition - INFO - Training history saved to: C:\Users\Nehal\Desktop\pet_emotion-main\models\training_history.json

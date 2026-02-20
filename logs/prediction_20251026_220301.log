@@ -1,0 +1,6 @@
+2025-10-26 22:03:01,224 - DogEmotionRecognition - INFO - ============================================================
+2025-10-26 22:03:01,224 - DogEmotionRecognition - INFO - DOG EMOTION RECOGNITION - PREDICTION
+2025-10-26 22:03:01,224 - DogEmotionRecognition - INFO - ============================================================
+2025-10-26 22:03:01,225 - DogEmotionRecognition - INFO - Loaded 4 classes: ['angry', 'happy', 'relaxed', 'sad']
+2025-10-26 22:03:01,225 - DogEmotionRecognition - INFO - Loading model from C:\Users\Nehal\Desktop\pet_emotion-main\models\dog_emotion_model.keras
+2025-10-26 22:03:02,260 - DogEmotionRecognition - INFO - Model loaded successfully
